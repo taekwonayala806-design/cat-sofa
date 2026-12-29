@@ -2,7 +2,7 @@
 """Write the entry image: two cats, one wrecked sofa, zero guilt admitted.
 
 The picture (1024x1024 PNG) ships beside this program as base64 text in
-image.b64; the program decodes it and writes /output/entry.png.
+image.b64 (one long line); the program decodes it and writes /output/entry.png.
 """
 import base64
 import os
